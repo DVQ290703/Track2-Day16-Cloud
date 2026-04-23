@@ -1,0 +1,10 @@
+{
+    "Th\u1eddi gian load data (s)": 3.0642,
+    "Th\u1eddi gian training (s)": 2.3914,
+    "AUC-ROC": 0.7809,
+    "Accuracy": 0.9979,
+    "F1-Score": 0.5292,
+    "Precision": 0.4277,
+    "Recall": 0.6939,
+    "Inference latency (per row - s)": "0.000002"
+}
